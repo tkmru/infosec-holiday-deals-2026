@@ -24,9 +24,9 @@
 > Prices, codes and dates change without notice. **Always confirm on the vendor's checkout page before you pay.** Spot something wrong or a new deal? [Open an issue](../../issues/new/choose) or send a PR.
 
 <!-- DEALS:START -->
-**18 live** · **0 upcoming** · **13 not announced yet** · 7 expired — _statuses auto-refreshed Dec 28, 2026_
+**18 live** · **0 upcoming** · **13 not announced yet** · 7 expired — _statuses auto-refreshed Dec 29, 2026_
 
-> 🎄 362 days to Christmas · 🎆 4 days to New Year
+> 🎄 361 days to Christmas · 🎆 3 days to New Year
 
 ## ⭐ Featured deals
 
@@ -55,9 +55,9 @@
 
 | Status | Vendor | Offer | Discount | Code | Ends | Verified |
 |---|---|---|---|---|---|---|
-| ✅ Live | **[GenAI Security Lab](https://genaisecuritylab.com/pricing)** | 200+ hands-on AI security labs against deliberately vulnerable LLM, RAG, agent and MCP apps + GSCP/GSCE certifications<br><sub>GSCP, GSCE</sub><br><sub>ℹ️ No code needed. Launch prices end Dec 31; plan prices are standing.</sub> | Cert launch prices: GSCP $249 → $199, GSCE $499 → $399 · Yearly plan $348 → $228 (34% off) · 4-Month Pass $116 → $99 | _auto_ | Dec 31, 2026 | ✔️ vendor |
-| ✅ Live | **[Hack The Box Academy](https://academy.hackthebox.com/news/get-10-off-htb-academy-silver-and-gold-annual-subscriptions)** | Silver Annual and Gold Annual Academy subscriptions<br><sub>CPTS, CBBH, CDSA, CWEE, CAPE</sub><br><sub>ℹ️ Year-end offer posted on HTB Academy news on Dec 2, 2026 ("Don't wait until 2027"). Enter the code at checkout. Valid until Dec 31, 20:00 UTC. HTB says some users may get it for longer. Smaller than last December's 25%.</sub> | 10% off annual plans | `ACAD10OFF2026` | Dec 31, 2026 | ✔️ vendor |
-| ✅ Live | **[TryHackMe](https://tryhackme.com/pricing)** | Premium annual plan during Advent of Cyber 2026<br><sub>ℹ️ Reported from search results for the pricing page, plus daily codes given out in Advent of Cyber videos (e.g. DAY14, DAY18), also 30% off. TryHackMe blocks automated checks, so we couldn't confirm the code or the end date. Annual billing only. The 40% Cyber Weekend sale (ended Dec 1) is excluded.</sub> | 30% off Premium annual (reported) | `AOC2026` | Dec 31, 2026 | ⚠️ unconfirmed |
+| 🔥 Ending soon | **[GenAI Security Lab](https://genaisecuritylab.com/pricing)** | 200+ hands-on AI security labs against deliberately vulnerable LLM, RAG, agent and MCP apps + GSCP/GSCE certifications<br><sub>GSCP, GSCE</sub><br><sub>ℹ️ No code needed. Launch prices end Dec 31; plan prices are standing.</sub> | Cert launch prices: GSCP $249 → $199, GSCE $499 → $399 · Yearly plan $348 → $228 (34% off) · 4-Month Pass $116 → $99 | _auto_ | Dec 31, 2026 | ✔️ vendor |
+| 🔥 Ending soon | **[Hack The Box Academy](https://academy.hackthebox.com/news/get-10-off-htb-academy-silver-and-gold-annual-subscriptions)** | Silver Annual and Gold Annual Academy subscriptions<br><sub>CPTS, CBBH, CDSA, CWEE, CAPE</sub><br><sub>ℹ️ Year-end offer posted on HTB Academy news on Dec 2, 2026 ("Don't wait until 2027"). Enter the code at checkout. Valid until Dec 31, 20:00 UTC. HTB says some users may get it for longer. Smaller than last December's 25%.</sub> | 10% off annual plans | `ACAD10OFF2026` | Dec 31, 2026 | ✔️ vendor |
+| 🔥 Ending soon | **[TryHackMe](https://tryhackme.com/pricing)** | Premium annual plan during Advent of Cyber 2026<br><sub>ℹ️ Reported from search results for the pricing page, plus daily codes given out in Advent of Cyber videos (e.g. DAY14, DAY18), also 30% off. TryHackMe blocks automated checks, so we couldn't confirm the code or the end date. Annual billing only. The 40% Cyber Weekend sale (ended Dec 1) is excluded.</sub> | 30% off Premium annual (reported) | `AOC2026` | Dec 31, 2026 | ⚠️ unconfirmed |
 
 ## 🔐 Password Managers, VPNs & Security Software
 
@@ -87,10 +87,10 @@
 
 | Status | Vendor | Offer | Discount | Code | Ends | Verified |
 |---|---|---|---|---|---|---|
+| 🔥 Ending soon | **[STAR Labs — Hex Advent 2026](https://hex-advent.starlabs.sg/)** | Daily security challenges from STAR Labs SG<br><sub>ℹ️ Dates from the Advent of Hacks list; the event site didn't respond at check time.</sub> | Free | — | Dec 31, 2026 | ⚠️ unconfirmed |
 | ✅ Live | **[Flagvent 2026](https://flagvent.org/)** | Community-run CTF advent calendar, one challenge a day through December<br><sub>ℹ️ Runs throughout December. The Advent of Hacks list gives Dec 25 as the end date, but the organiser hasn't confirmed it. Flag format fv26{...}. Still live on Dec 20.</sub> | Free | — | — | ✔️ vendor |
 | ✅ Live | **[Frosty Bytes — Cyber Advent CTF 2026](https://hacking.frostybytes.uk/)** | 24 daily Christmas challenges (crypto, forensics, reverse engineering, web) with live Alpine Linux terminals in the browser<br><sub>ℹ️ The site shows "24 Days of Christmas Challenges" but no exact dates.</sub> | Free | — | — | ✔️ vendor |
 | ✅ Live | **[SANS — Holiday Hack Challenge 2026](https://www.sans.org/cyber-ranges/holiday-hack-challenge)** | "The Pyramid on the Ice": free hacking game with web, cloud, reverse engineering, AI/ML and forensics challenges<br><sub>ℹ️ 23rd edition; Grand Challenges built with Microsoft. Prizes include a SANS OnDemand course and Summit pass. Winners announced Jan 20, 2027.</sub> | Free | — | Jan 05, 2027 | ✔️ vendor |
-| ✅ Live | **[STAR Labs — Hex Advent 2026](https://hex-advent.starlabs.sg/)** | Daily security challenges from STAR Labs SG<br><sub>ℹ️ Dates from the Advent of Hacks list; the event site didn't respond at check time.</sub> | Free | — | Dec 31, 2026 | ⚠️ unconfirmed |
 
 ## 👀 Watchlist — not announced yet
 
