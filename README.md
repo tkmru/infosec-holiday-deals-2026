@@ -24,9 +24,9 @@
 > Prices, codes and dates change without notice. **Always confirm on the vendor's checkout page before you pay.** Spot something wrong or a new deal? [Open an issue](../../issues/new/choose) or send a PR.
 
 <!-- DEALS:START -->
-**16 live** · **0 upcoming** · **13 not announced yet** · 9 expired — _statuses auto-refreshed Dec 30, 2026_
+**16 live** · **0 upcoming** · **13 not announced yet** · 9 expired — _statuses auto-refreshed Dec 31, 2026_
 
-> 🎄 360 days to Christmas · 🎆 2 days to New Year
+> 🎄 359 days to Christmas · 🎆 1 days to New Year
 
 ## ⭐ Featured deals
 
